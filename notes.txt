@@ -1,3 +1,26 @@
+npm run build
+npm run dev    
+
+firebase init hosting
+firebase login --reauth
+
+/Users/Karel/Downloads/czech_touch_typing $ git remote add origin git@github.com:kmichek/prstiky.git             
+
+https://github.com/kmichek/prstiky
+
+git add .
 git add index.html
 git commit -m "Fix browser tab title to Prstíky QWERTZ"
 git push
+
+git push -u origin main
+
+/Users/Karel/Downloads/czech_touch_typing $ git remote set-url origin https://github.com/kmichek/prstiky.git     
+
+
+git status
+git add .
+git commit -m "Add Firebase Hosting config and GitHub Actions workflows"
+git push
+
+o zpět ukončení a přepočítáni bilance
