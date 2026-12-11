@@ -24,3 +24,4 @@ git commit -m "Add Firebase Hosting config and GitHub Actions workflows"
 git push
 
 o zpět ukončení a přepočítáni bilance
+
