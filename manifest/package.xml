@@ -6,6 +6,10 @@
         <members>AuthenticanPOJO</members>
         <name>ApexClass</name>
     </types>
+    <types>
+        <members>faqChatbot</members>
+        <name>LightningComponentBundle</name>
+    </types>
     <version>63.0</version>
 </Package>
 
