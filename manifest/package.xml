@@ -3,6 +3,7 @@
     <types>
         <members>ApexTest</members>
         <members>ApexTest2</members>
+        <members>AuthenticanPOJO</members>
         <name>ApexClass</name>
     </types>
     <version>63.0</version>
